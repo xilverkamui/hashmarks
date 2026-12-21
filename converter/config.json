@@ -1,0 +1,9 @@
+{
+  "chrome_bookmarks_file": "auto",
+  "chrome_profile": "Default",
+  "output": "../data/bookmarks.json",
+  "raindrop_folders": ["Raindrop"],
+  "category_prefix": "c-",
+  "category_as_tag": false,
+  "drop_query_params": ["fbclid", "gclid", "mc_cid", "mc_eid"]
+}

@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-21T14:10:28Z",
+  "categories": {
+    "education": 2,
+    "entertainment": 2,
+    "work": 2
+  },
+  "tags": {
+    "data": 2,
+    "charts": 1,
+    "dev": 1,
+    "learning": 1,
+    "onlyhashtags": 1,
+    "viz": 1
+  },
+  "bookmarks": [
+    {
+      "id": "b_7282542303",
+      "title": "netflix.com",
+      "url": "https://netflix.com/",
+      "domain": "netflix.com",
+      "created": "2024-09-09T00:00:00Z",
+      "categories": [
+        "entertainment"
+      ],
+      "tags": [
+        "onlyhashtags"
+      ],
+      "sources": [
+        "raindrop"
+      ]
+    },
+    {
+      "id": "b_1506f71fdf",
+      "title": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "domain": "khanacademy.org",
+      "created": "2024-08-15T00:00:00Z",
+      "categories": [
+        "education"
+      ],
+      "tags": [
+        "learning"
+      ],
+      "sources": [
+        "raindrop"
+      ]
+    },
+    {
+      "id": "b_e49b39b2d8",
+      "title": "Top 10 #1 picks",
+      "url": "https://example.org/top10",
+      "domain": "example.org",
+      "created": "2024-07-02T00:00:00Z",
+      "categories": [
+        "entertainment"
+      ],
+      "tags": [],
+      "sources": [
+        "chrome"
+      ]
+    },
+    {
+      "id": "b_a922d603ea",
+      "title": "C# in Depth",
+      "url": "https://csharpindepth.com/",
+      "domain": "csharpindepth.com",
+      "created": "2024-06-01T00:00:00Z",
+      "categories": [],
+      "tags": [
+        "dev"
+      ],
+      "sources": [
+        "chrome"
+      ]
+    },
+    {
+      "id": "b_1d34b5c362",
+      "title": "Kaggle Datasets",
+      "url": "https://www.kaggle.com/",
+      "domain": "kaggle.com",
+      "created": "2024-05-11T08:00:00Z",
+      "categories": [
+        "work"
+      ],
+      "tags": [
+        "data"
+      ],
+      "sources": [
+        "chrome"
+      ]
+    },
+    {
+      "id": "b_af5ade7fb2",
+      "title": "Plotly Documentation",
+      "url": "https://plotly.com/",
+      "domain": "plotly.com",
+      "created": "2024-03-01T00:00:00Z",
+      "categories": [
+        "education",
+        "work"
+      ],
+      "tags": [
+        "charts",
+        "data",
+        "viz"
+      ],
+      "sources": [
+        "chrome",
+        "raindrop"
+      ]
+    },
+    {
+      "id": "b_113fa861bc",
+      "title": "Just a link",
+      "url": "https://example.com/page/?utm_source=news&id=7",
+      "domain": "example.com",
+      "created": null,
+      "categories": [],
+      "tags": [],
+      "sources": [
+        "chrome"
+      ]
+    }
+  ]
+}
