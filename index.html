@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>hashmarks</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1>hashmarks</h1>
+      <p id="summary" class="muted"></p>
+    </div>
+    <input id="q" class="search" type="search" placeholder="Cari judul, domain, atau tag" autocomplete="off" aria-label="Cari bookmark">
+  </header>
+
+  <main>
+    <p id="demo" class="notice" hidden>Menampilkan data contoh. Buat <code>data/bookmarks.json</code> lewat halaman converter untuk melihat bookmark Anda.</p>
+
+    <section aria-label="Kategori">
+      <h2 class="section-title">Kategori</h2>
+      <div id="categories" class="chips"></div>
+    </section>
+
+    <section id="tags-section" aria-label="Tag">
+      <h2 class="section-title">Tag</h2>
+      <div id="tags" class="chips"></div>
+      <button id="more-tags" class="btn" type="button" hidden></button>
+    </section>
+
+    <div class="status-row">
+      <p id="status" class="muted" role="status">Memuat…</p>
+      <button id="reset" class="btn" type="button" hidden>Reset filter</button>
+    </div>
+
+    <ul id="list" class="cards"></ul>
+    <button id="more" class="btn btn-wide" type="button" hidden></button>
+  </main>
+
+  <footer class="bottom muted">
+    <a href="convert.html">Converter</a>
+    <label class="file-link">Muat file JSON <input id="file" type="file" accept=".json,application/json"></label>
+  </footer>
+
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:10:28Z",
+  "version": 1,
+  "generated_at": "2026-12-21T22:24:17Z",
   "categories": {
     "education": 2,
     "entertainment": 2,
@@ -15,7 +16,7 @@
   },
   "bookmarks": [
     {
-      "id": "b_7282542303",
+      "id": "b_12yv8pyjt0s",
       "title": "netflix.com",
       "url": "https://netflix.com/",
       "domain": "netflix.com",
@@ -31,7 +32,7 @@
       ]
     },
     {
-      "id": "b_1506f71fdf",
+      "id": "b_axuia760c2",
       "title": "Khan Academy",
       "url": "https://www.khanacademy.org/",
       "domain": "khanacademy.org",
@@ -47,7 +48,7 @@
       ]
     },
     {
-      "id": "b_e49b39b2d8",
+      "id": "b_1pq7bo7vz2d",
       "title": "Top 10 #1 picks",
       "url": "https://example.org/top10",
       "domain": "example.org",
@@ -61,7 +62,7 @@
       ]
     },
     {
-      "id": "b_a922d603ea",
+      "id": "b_amw3r17x3w",
       "title": "C# in Depth",
       "url": "https://csharpindepth.com/",
       "domain": "csharpindepth.com",
@@ -75,7 +76,7 @@
       ]
     },
     {
-      "id": "b_1d34b5c362",
+      "id": "b_1iv6vvglc9p",
       "title": "Kaggle Datasets",
       "url": "https://www.kaggle.com/",
       "domain": "kaggle.com",
@@ -91,7 +92,7 @@
       ]
     },
     {
-      "id": "b_af5ade7fb2",
+      "id": "b_1taomebyl0e",
       "title": "Plotly Documentation",
       "url": "https://plotly.com/",
       "domain": "plotly.com",
@@ -111,7 +112,7 @@
       ]
     },
     {
-      "id": "b_113fa861bc",
+      "id": "b_modo7n46r6",
       "title": "Just a link",
       "url": "https://example.com/page/?utm_source=news&id=7",
       "domain": "example.com",
