@@ -233,7 +233,23 @@
     });
   }
 
+  function hostOf(url) {
+    var a = document.createElement('a');
+    a.href = url;
+    return a.hostname || url;
+  }
+
   function load() {
+    // config.js (written by scripts/build.js) may point to data hosted elsewhere.
+    var config = window.HashmarksConfig || {};
+    if (config.dataUrl) {
+      fetchJson(config.dataUrl)
+        .then(function (json) { setData(json, false, true); })
+        .catch(function () {
+          showError('Tidak bisa memuat data dari ' + hostOf(config.dataUrl) + '. Periksa alamatnya, dan pastikan server data mengirim header CORS (Access-Control-Allow-Origin).');
+        });
+      return;
+    }
     fetchJson('data/bookmarks.json')
       .then(function (json) { setData(json, false, true); })
       .catch(function () {
