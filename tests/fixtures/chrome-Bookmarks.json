@@ -1,0 +1,129 @@
+{
+   "checksum": "x",
+   "roots": {
+      "bookmark_bar": {
+         "children": [
+            {
+               "date_added": "13359808800000000",
+               "guid": "g1",
+               "id": "1",
+               "name": "Plotly Documentation #data #viz #c-work",
+               "type": "url",
+               "url": "https://plotly.com/"
+            },
+            {
+               "date_added": "13359888000000000",
+               "guid": "g2",
+               "id": "2",
+               "name": "Kaggle Datasets #data #c-work",
+               "type": "url",
+               "url": "https://www.kaggle.com/"
+            },
+            {
+               "date_added": "13361673600000000",
+               "guid": "g3",
+               "id": "3",
+               "name": "C# in Depth #dev",
+               "type": "url",
+               "url": "https://csharpindepth.com/"
+            },
+            {
+               "date_added": "13364352000000000",
+               "guid": "g4",
+               "id": "4",
+               "name": "Top 10 #1 picks #C-Entertainment",
+               "type": "url",
+               "url": "https://example.org/top10"
+            },
+            {
+               "date_added": "13364438400000000",
+               "guid": "g5",
+               "id": "5",
+               "name": "Bookmarklet",
+               "type": "url",
+               "url": "javascript:alert(1)"
+            },
+            {
+               "children": [
+                  {
+                     "date_added": "0",
+                     "guid": "g6",
+                     "id": "6",
+                     "name": "Just a link",
+                     "type": "url",
+                     "url": "https://example.com/page/?utm_source=news&id=7"
+                  }
+               ],
+               "date_added": "13348540800000000",
+               "guid": "f7",
+               "id": "7",
+               "name": "Misc",
+               "type": "folder"
+            }
+         ],
+         "date_added": "13348540800000000",
+         "guid": "f8",
+         "id": "8",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [
+            {
+               "children": [
+                  {
+                     "children": [
+                        {
+                           "date_added": "13353724800000000",
+                           "guid": "g9",
+                           "id": "9",
+                           "name": "Plotly Documentation #data #charts #c-education",
+                           "type": "url",
+                           "url": "https://plotly.com"
+                        },
+                        {
+                           "date_added": "13368153600000000",
+                           "guid": "g10",
+                           "id": "10",
+                           "name": "Khan Academy #learning #c-education",
+                           "type": "url",
+                           "url": "https://www.khanacademy.org/"
+                        },
+                        {
+                           "date_added": "13370313600000000",
+                           "guid": "g11",
+                           "id": "11",
+                           "name": "#onlyhashtags #c-entertainment",
+                           "type": "url",
+                           "url": "https://netflix.com/"
+                        }
+                     ],
+                     "date_added": "13348540800000000",
+                     "guid": "f12",
+                     "id": "12",
+                     "name": "Collection A",
+                     "type": "folder"
+                  }
+               ],
+               "date_added": "13348540800000000",
+               "guid": "f13",
+               "id": "13",
+               "name": "Raindrop",
+               "type": "folder"
+            }
+         ],
+         "date_added": "13348540800000000",
+         "guid": "f14",
+         "id": "14",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [],
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      },
+      "sync_transaction_version": "1"
+   },
+   "version": 1
+}

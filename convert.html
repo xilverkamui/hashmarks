@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>hashmarks converter</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <h1>Converter</h1>
+      <p class="muted"><a href="index.html">Ke viewer</a></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Cara pakai</h2>
+      <ol>
+        <li>Di Chrome desktop (akun utama): Bookmark manager, menu titik tiga, <b>Export bookmarks</b>. Hasilnya file HTML.</li>
+        <li>Pilih file itu di bawah. Boleh lebih dari satu file. File <code>Bookmarks</code> dari folder profil Chrome juga bisa.</li>
+        <li>Periksa ringkasannya, lalu unduh <code>bookmarks.json</code>.</li>
+      </ol>
+      <p class="muted">Semua diproses di browser ini. File tidak diunggah ke mana pun.</p>
+    </section>
+
+    <label id="drop" class="drop">
+      Pilih atau seret file bookmark ke sini
+      <input id="files" type="file" multiple accept=".html,.htm,.json,text/html,application/json">
+    </label>
+
+    <section class="panel">
+      <h2>Pengaturan</h2>
+      <label class="field"><span>Nama folder hasil import Raindrop (untuk menandai sumber)</span>
+        <input id="opt-folder" type="text" value="Raindrop"></label>
+      <label class="field"><span>Awalan kategori di judul (contoh: c- untuk #c-entertainment)</span>
+        <input id="opt-prefix" type="text" value="c-"></label>
+      <label class="check"><input id="opt-cat-tag" type="checkbox"> Jadikan kategori sebagai tag juga</label>
+    </section>
+
+    <p id="message" class="muted" role="status"></p>
+
+    <section id="result" class="panel hidden">
+      <h2>Ringkasan</h2>
+      <ul id="stats" class="stats"></ul>
+      <button id="download" class="btn btn-primary btn-wide" type="button">Unduh bookmarks.json</button>
+    </section>
+
+    <section id="details" class="hidden">
+      <h2 class="section-title">Kategori</h2>
+      <div id="cat-list" class="chips"></div>
+      <h2 class="section-title">Tag</h2>
+      <div id="tag-list" class="chips"></div>
+      <h2 class="section-title">Tag yang hanya dipakai sekali (cek typo)</h2>
+      <div id="rare-list" class="chips"></div>
+      <h2 class="section-title">Contoh hasil</h2>
+      <ul id="preview" class="cards"></ul>
+    </section>
+  </main>
+
+  <script src="assets/js/convert-core.js"></script>
+  <script src="assets/js/convert-ui.js"></script>
+</body>
+</html>

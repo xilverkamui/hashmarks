@@ -1,0 +1,133 @@
+/* hashmarks - dark, large-target styles meant for phone and TV (10-foot UI).
+   Plain CSS, no gap on flex, no build step. Focus is very visible for D-pad use. */
+
+:root {
+  --bg: #0f1419;
+  --panel: #19212b;
+  --panel-hover: #212c39;
+  --text: #eef2f6;
+  --muted: #9aa7b5;
+  --accent: #5aa9ff;
+  --accent-bg: #173a63;
+  --focus: #ffd166;
+  --category: #7bd88f;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 18px; }
+@media (min-width: 1100px) { html { font-size: 22px; } }
+@media (min-width: 1700px) { html { font-size: 26px; } }
+
+body {
+  margin: 0 auto;
+  max-width: 78rem;
+  padding: 1rem 1rem 3rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.4;
+}
+
+h1 { margin: 0; font-size: 1.6rem; }
+h2.section-title { margin: 1.2rem 0 0.4rem; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.muted { color: var(--muted); }
+a { color: var(--accent); }
+code { background: var(--panel); padding: 0.1rem 0.35rem; border-radius: 4px; }
+
+.top-row { display: flex; align-items: baseline; flex-wrap: wrap; }
+.top-row .muted { margin: 0.2rem 1rem 0 0; }
+.top-row h1 { margin-right: 1rem; }
+
+.search, .field input[type="text"] {
+  width: 100%;
+  margin-top: 0.7rem;
+  padding: 0.7rem 0.9rem;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--panel);
+  border: 2px solid transparent;
+  border-radius: 10px;
+}
+
+.notice { margin: 1rem 0 0; padding: 0.7rem 0.9rem; background: #3a2f12; color: #ffd98a; border-radius: 10px; font-size: 0.9rem; }
+
+/* Focus ring shared by everything focusable. */
+a:focus, button:focus, input:focus, label.file-link:focus-within, .drop:focus {
+  outline: 4px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* Chips and buttons */
+.chips { display: flex; flex-wrap: wrap; margin: -0.25rem; }
+
+.chip, .btn {
+  margin: 0.25rem;
+  padding: 0.55rem 0.95rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--panel);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.chip:hover, .btn:hover { background: var(--panel-hover); }
+.chip.active { background: var(--accent-bg); border-color: var(--accent); }
+.chip-count { margin-left: 0.5rem; color: var(--muted); font-size: 0.85em; }
+.chip.active .chip-count { color: var(--text); }
+
+.btn { border-radius: 10px; }
+.btn-wide { display: block; width: 100%; margin: 1rem 0 0; padding: 0.8rem; text-align: center; }
+.btn-primary { background: var(--accent-bg); border-color: var(--accent); }
+
+.status-row { display: flex; align-items: center; justify-content: space-between; margin-top: 1.2rem; }
+.status-row p { margin: 0; }
+
+/* Bookmark cards */
+.cards { list-style: none; margin: 0.6rem 0 0; padding: 0; }
+.cards li { margin: 0 0 0.6rem; }
+
+.card {
+  display: block;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  text-decoration: none;
+  background: var(--panel);
+  border-radius: 12px;
+}
+.card:hover { background: var(--panel-hover); }
+.card-title { display: block; font-size: 1.05rem; font-weight: 600; overflow-wrap: anywhere; }
+.card-meta { display: block; margin-top: 0.15rem; font-size: 0.8rem; color: var(--muted); }
+.card-labels { display: block; margin-top: 0.4rem; }
+.label { display: inline-block; margin: 0 0.35rem 0.2rem 0; padding: 0.05rem 0.5rem; font-size: 0.75rem; color: var(--accent); background: rgba(90, 169, 255, 0.12); border-radius: 999px; }
+.label-category { color: var(--category); background: rgba(123, 216, 143, 0.12); }
+
+.bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; font-size: 0.8rem; }
+.file-link { cursor: pointer; text-decoration: underline; }
+.file-link input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+/* Converter page */
+.panel { margin-top: 1rem; padding: 1rem 1.1rem; background: var(--panel); border-radius: 12px; }
+.panel h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.panel ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
+.panel li { margin: 0.25rem 0; }
+
+.drop { display: block; margin-top: 1rem; padding: 1.6rem 1rem; text-align: center; color: var(--muted); border: 2px dashed #3a4756; border-radius: 12px; cursor: pointer; }
+.drop.over { border-color: var(--accent); color: var(--text); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop:focus-within { outline: 4px solid var(--focus); outline-offset: 3px; }
+
+.field { display: block; margin: 0.7rem 0; }
+.field span { display: block; font-size: 0.8rem; color: var(--muted); }
+.field input[type="text"] { margin-top: 0.2rem; background: var(--bg); border-color: #2d3947; }
+.check { display: block; margin: 0.7rem 0; }
+
+.stats { margin: 0; padding: 0; list-style: none; }
+.stats li { display: flex; justify-content: space-between; padding: 0.25rem 0; border-bottom: 1px solid #263140; }
+.stats li:last-child { border-bottom: 0; }
+.error { color: #ff8a8a; }
+.hidden { display: none; }
+
+/* Author display rules must not defeat the hidden attribute. */
+[hidden] { display: none !important; }
